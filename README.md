@@ -1,6 +1,10 @@
-![ChPa — independent projects](assets/header.svg)
+![ChPa — independent developer](assets/header.svg)
 
-I build software, interactive websites and digital experiences around things I'm interested in.
+I'm ChPa, an independent developer interested in AI, software development, science and technology.
+
+I enjoy exploring ideas, experimenting with new technologies and turning them into working projects. AI is a central part of how I build, particularly with Codex and Claude.
+
+My goal is to make the world a better place through what I create, in whatever way I can.
 
 ## Featured projects
 
