@@ -1,16 +1,17 @@
-## Hi there 👋
+![ChPa — independent projects](assets/header.svg)
 
-<!--
-**ch10pa/ch10pa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software, interactive websites and digital experiences around things I'm interested in.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Iraklis On Tour
+
+An interactive 3D globe and historical archive of Iraklis' away games in football, basketball and volleyball, from 2000 onwards. Explore stadiums, opponents, match results and travel history in Greek or English.
+
+[![Iraklis On Tour — interactive globe and match statistics](https://raw.githubusercontent.com/ch10pa/Iraklis-On-Tour-Showcase/main/images/iraklis-on-tour.png)](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en)
+
+**[Explore the live project](https://iraklis-on-tour.web-afresh.workers.dev/?lang=en)** · [Project showcase](https://github.com/ch10pa/Iraklis-On-Tour-Showcase)
+
+<sub>React · TypeScript · MapLibre GL JS · Cloudflare Workers</sub>
+
+<sub>Map credits: [OpenFreeMap](https://openfreemap.org/), © [OpenMapTiles](https://openmaptiles.org/), data from [© OpenStreetMap contributors (ODbL)](https://www.openstreetmap.org/copyright) and [Natural Earth](https://www.naturalearthdata.com/).</sub>
