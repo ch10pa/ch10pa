@@ -1,36 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title">
 <title id="title">ChPa — independent developer</title>
-<desc id="desc">Minimal dark navy banner with blue typography and an abstract contour-line pattern.</desc>
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b2b"/><stop offset="1" stop-color="#080e18"/></linearGradient>
-<linearGradient id="lines" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#3d85fa" stop-opacity=".04"/><stop offset=".65" stop-color="#3d85fa" stop-opacity=".42"/><stop offset="1" stop-color="#7eb6ff" stop-opacity=".22"/></linearGradient>
-<clipPath id="clip"><rect width="1200" height="270" rx="18"/></clipPath>
-</defs>
-<g clip-path="url(#clip)">
-<rect width="1200" height="270" fill="url(#bg)"/>
-<g fill="none" stroke="url(#lines)" stroke-width="1.25">
-<path d="M 525 -35 C 780 45, 595 104, 825 134 S 1050 204, 1110 310"/>
-<path d="M 545 -35 C 788 50, 610 111, 839 138 S 1063 208, 1131 310"/>
-<path d="M 565 -35 C 796 55, 625 118, 853 142 S 1076 212, 1152 310"/>
-<path d="M 585 -35 C 804 60, 640 125, 867 146 S 1089 216, 1173 310"/>
-<path d="M 605 -35 C 812 65, 655 132, 881 150 S 1102 220, 1194 310"/>
-<path d="M 625 -35 C 820 70, 670 139, 895 154 S 1115 224, 1215 310"/>
-<path d="M 645 -35 C 828 75, 685 146, 909 158 S 1128 228, 1236 310"/>
-<path d="M 665 -35 C 836 80, 700 153, 923 162 S 1141 232, 1257 310"/>
-<path d="M 685 -35 C 844 85, 715 160, 937 166 S 1154 236, 1278 310"/>
-<path d="M 705 -35 C 852 90, 730 167, 951 170 S 1167 240, 1299 310"/>
-<path d="M 725 -35 C 860 95, 745 174, 965 174 S 1180 244, 1320 310"/>
-<path d="M 745 -35 C 868 100, 760 181, 979 178 S 1193 248, 1341 310"/>
-<path d="M 765 -35 C 876 105, 775 188, 993 182 S 1206 252, 1362 310"/>
-<path d="M 785 -35 C 884 110, 790 195, 1007 186 S 1219 256, 1383 310"/>
-<path d="M 805 -35 C 892 115, 805 202, 1021 190 S 1232 260, 1404 310"/>
-<path d="M 825 -35 C 900 120, 820 209, 1035 194 S 1245 264, 1425 310"/>
-<path d="M 845 -35 C 908 125, 835 216, 1049 198 S 1258 268, 1446 310"/>
-<path d="M 865 -35 C 916 130, 850 223, 1063 202 S 1271 272, 1467 310"/>
-<path d="M 885 -35 C 924 135, 865 230, 1077 206 S 1284 276, 1488 310"/>
+<rect width="1200" height="270" rx="18" fill="#0b1019"/>
+<g transform="translate(353 30) scale(.36)">
+<path fill="#0083fb" d="M223 16C110 21 14 114 14 244C14 368 107 468 232 468C299 468 354 435 397 388Q408 377 398 357L348 308Q339 301 329 310C309 328 286 339 260 339C205 339 161 296 161 240C161 184 207 140 260 140C286 140 312 153 327 172Q338 180 346 172L399 119Q407 108 399 94C352 43 295 13 223 16Z"/>
+<g fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+<path d="M31 165H123L203 87H278"/><path d="M16 224H105"/><path d="M18 288H100L125 312V360Q125 377 140 377H201"/>
+<circle cx="298" cy="87" r="19"/><circle cx="123" cy="224" r="19"/><circle cx="222" cy="377" r="19"/>
 </g>
-<rect x="58" y="46" width="35" height="3" rx="1.5" fill="#63a3ff"/>
-<text x="54" y="149" font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="700" letter-spacing="-5" fill="#f3f6fc">Ch<tspan fill="#63a3ff">Pa</tspan></text>
-<text x="60" y="194" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" letter-spacing="3.5" fill="#a8b8ce">INDEPENDENT DEVELOPER</text>
-<path d="M1142 221v22h-22" fill="none" stroke="#63a3ff" stroke-width="2"/>
-</g></svg>
+<path fill="#0083fb" d="M431 19H507Q524 19 524 40V161Q557 135 596 135C673 135 721 187 721 256V444Q721 463 703 463H628Q611 463 611 446V268C611 246 593 232 572 232C548 232 524 245 524 267V444Q524 463 507 463H431Q414 463 414 442V40Q414 19 431 19Z"/>
+<path fill="#fff" fill-rule="evenodd" d="M763 27H902C994 27 1054 83 1054 175C1054 267 998 326 909 326H842V442Q842 463 823 463H763Q744 463 744 443V48Q744 27 763 27ZM842 119V234H900C936 234 956 211 956 176C956 142 934 119 900 119Z"/>
+<path fill="#fff" fill-rule="evenodd" d="M1081 167C1115 145 1155 133 1197 133C1305 133 1359 185 1359 272V446Q1359 463 1343 463H1280Q1262 463 1262 443V435C1230 461 1196 473 1150 473C1080 473 1029 433 1029 372C1029 304 1086 258 1178 258C1210 258 1234 259 1253 263C1253 229 1229 213 1190 213C1161 213 1133 223 1103 239Q1084 248 1070 232C1055 214 1059 183 1081 167ZM1255 326C1234 319 1210 317 1188 319C1156 322 1134 338 1134 361C1134 383 1154 396 1181 396C1224 396 1255 366 1255 326Z"/>
+</g>
+<text x="600" y="239" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="3.6" text-anchor="middle" fill="#a8b8ce">INDEPENDENT DEVELOPER</text>
+</svg>
