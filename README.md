@@ -4,7 +4,7 @@ I'm ChPa, an independent developer interested in AI, software development, scien
 
 I enjoy exploring ideas, experimenting with new technologies and turning them into working projects. AI is a central part of how I build, particularly with Codex and Claude.
 
-My goal is to make the world a better place through what I create, in whatever way I can.
+My goal is to make the world a better place.
 
 ## Featured projects
 
@@ -19,3 +19,26 @@ An interactive 3D globe and historical archive of Iraklis' away games in footbal
 <sub>React · TypeScript · MapLibre GL JS · Cloudflare Workers</sub>
 
 <sub>Map credits: [OpenFreeMap](https://openfreemap.org/), © [OpenMapTiles](https://openmaptiles.org/), data from [© OpenStreetMap contributors (ODbL)](https://www.openstreetmap.org/copyright) and [Natural Earth](https://www.naturalearthdata.com/).</sub>
+
+---
+
+### Starry Greece
+
+A free light pollution map and field guide for stargazing and astrophotography in Greece. Explore estimated Bortle classes, 96 potential observing locations, satellite imagery and moonlight-free observing windows. The map uses historical 2014 lighting data, and locations are not necessarily field-verified.
+
+[![Starry Greece — light pollution map, observing locations and Bortle scale](https://raw.githubusercontent.com/ch10pa/Starry-Greece-Showcase/main/images/starry-greece.png)](https://starry-greece.pages.dev/)
+
+**[Explore the live project](https://starry-greece.pages.dev/)** · [Project showcase](https://github.com/ch10pa/Starry-Greece-Showcase)
+
+<sub>JavaScript · Leaflet · GSAP · SunCalc · Cloudflare Pages</sub>
+
+<details>
+<summary>Map screenshot credits</summary>
+
+Sky brightness adapted from [Falchi et al. (2016), GFZ Data Services](https://doi.org/10.5880/GFZ.1.4.2016.001), *The New World Atlas of Artificial Night Sky Brightness*, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). I cropped the data to Greece, reprojected it, applied a colour scale and estimated Bortle classes using the [BortleBuddy thresholds](https://app.bortlebuddy.com/lightpollutionmap). The sky layer in this screenshot is for noncommercial use.
+
+Greek boundaries and coastlines adapted from [geodata.gov.gr via the American School of Classical Studies at Athens](https://ascsa.edu.gr/excavations/ancient-corinth/digital-corinth/maps-gis-data-and-archaeological-data-for-corinth-and-greece), simplified and reprojected under [CC BY 3.0 Greece](https://creativecommons.org/licenses/by/3.0/gr/). Place labels selected from [© GeoNames contributors](https://www.geonames.org/export/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Additional geography from [Natural Earth](https://www.naturalearthdata.com/). Mapped features include data from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/).
+
+[Full map credits and modifications](https://starry-greece.pages.dev/credits#cartography)
+
+</details>
