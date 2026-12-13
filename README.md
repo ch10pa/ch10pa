@@ -22,13 +22,13 @@ An interactive 3D globe and historical archive of Iraklis' away games in footbal
 
 ---
 
-### Starry Greece
+### AsteroTopoi
 
 A free light pollution map and field guide for stargazing and astrophotography in Greece. Explore estimated Bortle classes, 96 potential observing locations, satellite imagery and moonlight-free observing windows. The map uses historical 2014 lighting data, and locations are not necessarily field-verified.
 
-[![Starry Greece — light pollution map, observing locations and Bortle scale](https://raw.githubusercontent.com/ch10pa/Starry-Greece-Showcase/main/images/starry-greece.png)](https://starry-greece.pages.dev/)
+[![AsteroTopoi light pollution map of Greece with observing locations and the Bortle scale](https://raw.githubusercontent.com/ch10pa/AsteroTopoi-Showcase/main/images/asterotopoi.png)](https://asterotopoi.pages.dev/)
 
-**[Explore the live project](https://starry-greece.pages.dev/)** · [Project showcase](https://github.com/ch10pa/Starry-Greece-Showcase)
+**[Explore the live project](https://asterotopoi.pages.dev/)** · [Project showcase](https://github.com/ch10pa/AsteroTopoi-Showcase)
 
 <sub>JavaScript · Leaflet · GSAP · SunCalc · Cloudflare Pages</sub>
 
@@ -39,6 +39,6 @@ Sky brightness adapted from [Falchi et al. (2016), GFZ Data Services](https://do
 
 Greek boundaries and coastlines adapted from [geodata.gov.gr via the American School of Classical Studies at Athens](https://ascsa.edu.gr/excavations/ancient-corinth/digital-corinth/maps-gis-data-and-archaeological-data-for-corinth-and-greece), simplified and reprojected under [CC BY 3.0 Greece](https://creativecommons.org/licenses/by/3.0/gr/). Place labels selected from [© GeoNames contributors](https://www.geonames.org/export/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Additional geography from [Natural Earth](https://www.naturalearthdata.com/). Mapped features include data from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/).
 
-[Full map credits and modifications](https://starry-greece.pages.dev/credits#cartography)
+[Full map credits and modifications](https://asterotopoi.pages.dev/credits#cartography)
 
 </details>
