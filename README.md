@@ -42,3 +42,17 @@ Greek boundaries and coastlines adapted from [geodata.gov.gr via the American Sc
 [Full map credits and modifications](https://asterotopoi.pages.dev/credits#cartography)
 
 </details>
+
+---
+
+### Greece Unfolded
+
+A map of what to experience in Greece, and when. Browse 363 places and events by season, theme and region, from gorges and hot springs to carnivals and chestnut festivals, on a 3D satellite map. In Greek. The live site is on its way.
+
+[![Greece Unfolded homepage with a relief map of Greece and menus for when to go and what to do](https://raw.githubusercontent.com/ch10pa/Greece-Unfolded-Showcase/main/images/greece-unfolded.png)](https://github.com/ch10pa/Greece-Unfolded-Showcase)
+
+**[Project showcase](https://github.com/ch10pa/Greece-Unfolded-Showcase)**
+
+<sub>Astro · TypeScript · Preact · MapLibre GL JS · three.js</sub>
+
+<sub>Map credits: [Sentinel-2 cloudless 2024](https://s2maps.eu) by [EOX IT Services GmbH](https://eox.at) (contains modified Copernicus Sentinel data 2024), recoloured and shaded, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Elevation: [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) by Mapzen.</sub>
