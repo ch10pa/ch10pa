@@ -47,7 +47,7 @@ Greek boundaries and coastlines adapted from [geodata.gov.gr via the American Sc
 
 ### Greece Unfolded
 
-A map of what to experience in Greece, and when. Browse 363 places and events by season, theme and region, from gorges and hot springs to carnivals and chestnut festivals, on a 3D satellite map. In Greek. The live site is on its way.
+A map of what to experience in Greece, and when. Browse 572 places and events by season, theme and region, from gorges and hot springs to carnivals and chestnut festivals, on a 3D satellite map. In Greek. The live site is on its way.
 
 [![Greece Unfolded homepage with a relief map of Greece and menus for when to go and what to do](https://raw.githubusercontent.com/ch10pa/Greece-Unfolded-Showcase/main/images/greece-unfolded.png)](https://github.com/ch10pa/Greece-Unfolded-Showcase)
 
