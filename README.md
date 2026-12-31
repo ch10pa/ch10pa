@@ -16,6 +16,14 @@ Make QR codes for links, guest Wi-Fi, contacts and events. Customise the colour,
 
 **[Explore the live project](https://one-little-square.pages.dev/)** · [Project showcase](https://github.com/ch10pa/One-Little-Square-Showcase)
 
+### ZoaPantou
+
+Explore wildlife recorded across Greece. Search by species, prefecture or island, with photographs, scientific names and observation sources in Greek and English.
+
+[![The Greek wildlife search over a forested coast](https://raw.githubusercontent.com/ch10pa/ZoaPantou-Showcase/main/images/zoapantou.png)](https://zoapantou.pages.dev/)
+
+**[Explore the live project](https://zoapantou.pages.dev/)** · [Project showcase](https://github.com/ch10pa/ZoaPantou-Showcase)
+
 ### Out Past Ten
 
 A late-night guide to 400 cities. Check which shops stay open after 10 pm, how to get across town and where to find local help. Hours use each city's local time.
