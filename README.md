@@ -8,6 +8,14 @@ My goal is to make the world a better place.
 
 ## Featured projects
 
+### One Little Square
+
+Make QR codes for links, guest Wi-Fi, contacts and events. Customise the colour, add a logo and download a PNG or SVG, or arrange copies on A4. Your content stays in your browser.
+
+[![The QR editor with a sample website link and a live code preview](https://raw.githubusercontent.com/ch10pa/One-Little-Square-Showcase/main/images/one-little-square.png)](https://one-little-square.pages.dev/)
+
+**[Explore the live project](https://one-little-square.pages.dev/)** · [Project showcase](https://github.com/ch10pa/One-Little-Square-Showcase)
+
 ### Out Past Ten
 
 A late-night guide to 400 cities. Check which shops stay open after 10 pm, how to get across town and where to find local help. Hours use each city's local time.
